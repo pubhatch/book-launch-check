@@ -1,0 +1,65 @@
+{
+  "title": "The Balcony Tomato Handbook",
+  "subtitle": "Grow a Summer of Tomatoes in Pots, Step by Step",
+  "author": "Example Author",
+  "imprint": "Example Press",
+  "series": "",
+  "seriesNumber": null,
+  "trimSize": "6 x 9 in",
+  "formats": [
+    "ebook",
+    "paperback"
+  ],
+  "isbns": {
+    "ebook": "",
+    "paperback": "9780306406157"
+  },
+  "descriptionHtml": "<b>No garden? You can still pick ripe tomatoes all summer.</b><br><br>The Balcony Tomato Handbook is for <i>beginners</i> with a balcony, a patio or one sunny step. It shows which varieties suit pots, how big the pot must be, what to feed and when, and how to deal with the problems every grower meets in a first season.<br><br>Inside you will find:<ul><li>The eight varieties that crop well in containers, and the ones to skip</li><li>A week-by-week calendar from seed to last harvest</li><li>Watering and feeding amounts by pot size, so you never guess</li><li>Photos of the ten commonest leaf and fruit problems, with the fix for each</li><li>What to do when you go away for a week in July</li></ul>Each chapter ends with a one-page checklist you can follow with soil on your hands. There is no jargon and no equipment you can't buy at a hardware shop.<br><br>You can keep buying pale supermarket tomatoes, or you can grow your own a few steps from the kitchen. The plants are forgiving, the method is simple, and the first ripe one makes the whole thing worth it.<br><br><b>Start with one pot this weekend.</b>",
+  "keywords": [
+    "container tomato growing",
+    "balcony vegetable garden",
+    "growing tomatoes for beginners",
+    "patio gardening book",
+    "small space vegetable gardening",
+    "tomatoes in pots",
+    "urban gardening guide"
+  ],
+  "categories": {
+    "ebook": [
+      "Vegetable Gardening",
+      "Container Gardening",
+      "Urban Gardening"
+    ],
+    "print": [
+      "Vegetable Gardening",
+      "Container Gardening",
+      "Urban Gardening"
+    ]
+  },
+  "pricesUsd": {
+    "ebook": 4.99,
+    "paperback": 13.99
+  },
+  "printCostUsd": {
+    "paperback": 2.92
+  },
+  "royaltyRate": {
+    "paperback": 0.6
+  },
+  "print": {
+    "paperback": {
+      "interiorPages": 160,
+      "coverBuiltForPages": 160,
+      "spineText": true
+    }
+  },
+  "aiDisclosure": {
+    "text": "assisted",
+    "images": "none",
+    "translation": "none"
+  },
+  "drm": true,
+  "kdpSelect": false,
+  "ebookSoldElsewhere": true,
+  "praiseQuotes": []
+}

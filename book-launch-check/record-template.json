@@ -1,0 +1,73 @@
+{
+  "title": "",
+  "subtitle": "",
+  "author": "",
+  "imprint": "",
+  "series": "",
+  "seriesNumber": null,
+  "trimSize": "",
+  "formats": [
+    "ebook",
+    "paperback"
+  ],
+  "isbns": {
+    "ebook": "",
+    "paperback": "",
+    "hardcover": ""
+  },
+  "descriptionHtml": "",
+  "keywords": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "categories": {
+    "ebook": [
+      "",
+      "",
+      ""
+    ],
+    "print": [
+      "",
+      "",
+      ""
+    ]
+  },
+  "pricesUsd": {
+    "ebook": null,
+    "paperback": null,
+    "hardcover": null
+  },
+  "printCostUsd": {
+    "paperback": null,
+    "hardcover": null
+  },
+  "royaltyRate": {
+    "paperback": null,
+    "hardcover": null
+  },
+  "print": {
+    "paperback": {
+      "interiorPages": null,
+      "coverBuiltForPages": null,
+      "spineText": null
+    },
+    "hardcover": {
+      "interiorPages": null,
+      "coverBuiltForPages": null
+    }
+  },
+  "aiDisclosure": {
+    "text": "",
+    "images": "",
+    "translation": ""
+  },
+  "drm": null,
+  "kdpSelect": null,
+  "ebookSoldElsewhere": null,
+  "praiseQuotes": []
+}
