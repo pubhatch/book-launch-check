@@ -15,6 +15,8 @@ AI disclosure answers, DRM, and KDP Select against selling the ebook elsewhere.
 **What it does not do:** write your book, log in to anything, fill in retailer forms, or publish.
 The script uses the Python standard library only and never touches the network.
 
-A ready-made zip is at https://www.pubhatch.com/pack.
+**Download, no sign-up:** [book-launch-check.zip](https://github.com/pubhatch/book-launch-check/raw/main/book-launch-check.zip). Upload it in Claude (Customize, then Skills, then +, then Upload a skill), or unzip it into `~/.claude/skills/` for Claude Code.
+
+**How it was built:** Claude Code turned our own pre-upload checklist into the SKILL.md and wrote the checker script. A second Claude Code session, with no context, then tried to break the script; it found crashes on wrong-typed input and some wrong results on edge cases, which were fixed before release.
 
 Not affiliated with Amazon, IngramSpark or Anthropic. Free to use and share unchanged. No warranty.
